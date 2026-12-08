@@ -2378,6 +2378,9 @@ class SOMPZnz_fast(CatEstimator):
         cell_deep_spec_data : Table
             Input deep spectroscopic cell data
 
+        cell_wide_spec_data : Table
+            Input wide spectroscopic data
+
         cell_wide_wide_data : Table
             Input wide som data
 
